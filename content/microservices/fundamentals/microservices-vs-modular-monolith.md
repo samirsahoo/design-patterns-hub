@@ -12,7 +12,6 @@ prerequisites:
   - /software-architecture/introduction
   - /domain-driven-design/strategic/bounded-context
 related:
-  - /system-design/case-studies/order-management-system
   - /hexagonal-architecture/layered-vs-hexagonal
   - /domain-driven-design/fundamentals
 ---
@@ -218,7 +217,7 @@ Expose one public API per module, keep internals package-private, give each modu
 ## Related topics
 
 - [What Is a Bounded Context?](/domain-driven-design/strategic/bounded-context)
-- [Designing an Order Management System](/system-design/case-studies/order-management-system)
+- [Designing an Order Management System](https://samirsahoo.github.io/system-design/case-studies/order-management-system/)
 - [Introduction to Software Architecture](/software-architecture/introduction)
 - [Layered versus Hexagonal Architecture](/hexagonal-architecture/layered-vs-hexagonal)
 

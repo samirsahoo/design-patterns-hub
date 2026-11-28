@@ -12,7 +12,6 @@ prerequisites:
   - /data-systems/data-models-and-query-languages
 related:
   - /data-systems/transactions-and-isolation
-  - /system-design/building-blocks/choosing-a-database
   - /data-systems/batch-processing
 ---
 
@@ -94,7 +93,7 @@ The B-tree, standard since the 1970s, breaks the database into fixed-size **page
 - **Primary index:** finds a row by its primary key. In a **clustered index** (InnoDB), the row is stored inside the index; in a **heap file** design (PostgreSQL), the index points to the row's location.
 - **Secondary indexes:** on non-unique columns; each entry points to a list of matching rows (or includes the primary key). Essential for joins and filters.
 - **Covering index** (index with included columns): stores some columns in the index so a query can be answered from the index alone.
-- **Multi-column (concatenated) indexes:** `(last_name, first_name)` serves queries on `last_name` or both, not on `first_name` alone. **Spatial indexes** (R-trees) and **geohash** handle multi-dimensional queries like "restaurants near me", see [Designing a Proximity Service](/system-design/case-studies/proximity-service).
+- **Multi-column (concatenated) indexes:** `(last_name, first_name)` serves queries on `last_name` or both, not on `first_name` alone. **Spatial indexes** (R-trees) and **geohash** handle multi-dimensional queries like "restaurants near me", see [Designing a Proximity Service](https://samirsahoo.github.io/system-design/case-studies/proximity-service/).
 - **Full-text and fuzzy indexes:** Lucene uses an SSTable-like term dictionary and finite automata for fuzzy matching.
 
 ## In-memory databases
@@ -169,7 +168,7 @@ Queries read only the columns they need, and columns compress very well, which r
 ## Related topics
 
 - [Transactions and Isolation Levels](/data-systems/transactions-and-isolation)
-- [Choosing a Database](/system-design/building-blocks/choosing-a-database)
+- [Choosing a Database](https://samirsahoo.github.io/system-design/building-blocks/choosing-a-database/)
 - [Batch Processing](/data-systems/batch-processing)
 - [Stream Processing](/data-systems/stream-processing)
 

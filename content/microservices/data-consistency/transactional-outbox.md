@@ -9,8 +9,6 @@ javaVersion: 21
 tags: [microservices, outbox, kafka, cdc, data-consistency, spring-boot]
 keywords: [transactional outbox pattern, dual write problem, debezium outbox, polling publisher, inbox pattern deduplication, idempotent consumer, spring boot outbox kafka, at least once delivery]
 lastReviewed: 2026-11-01
-prerequisites:
-  - /system-design/building-blocks/message-queues-and-delivery-semantics
 related:
   - /microservices/data-consistency/saga-pattern
   - /data-systems/stream-processing
@@ -174,7 +172,7 @@ Processed message IDs, written in the same transaction as the consumer's side ef
 ## Related topics
 
 - [Saga Pattern](/microservices/data-consistency/saga-pattern)
-- [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics)
+- [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/)
 - [Event-Driven Microservices with Spring Cloud Stream](/microservices/communication/event-driven-spring-cloud-stream)
 - [Stream Processing](/data-systems/stream-processing)
 

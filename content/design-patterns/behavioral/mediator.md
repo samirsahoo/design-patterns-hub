@@ -146,7 +146,7 @@ Mediators are often *implemented* with Observer: colleagues publish events and t
 
 ## At architecture scale
 
-A **saga orchestrator** in microservices is a mediator: services do not call each other; the orchestrator receives replies and decides the next step. **Choreography** is the Observer-style alternative where services react to each other's events. See the [order management case study](/system-design/case-studies/order-management-system).
+A **saga orchestrator** in microservices is a mediator: services do not call each other; the orchestrator receives replies and decides the next step. **Choreography** is the Observer-style alternative where services react to each other's events. See the [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/).
 
 ## Real-world uses
 

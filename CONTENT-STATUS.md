@@ -10,7 +10,14 @@ When you publish an article:
 2. Remove it from the `planned:` list in its section's `_index.md`.
 3. Add `page:` to any learning-path step that covers it.
 
-Last updated: 2026-11-01
+Last updated: 2026-11-28
+
+> **The system design curriculum has moved.** Everything that used to live under
+> `content/system-design/`, plus the system design interview learning path, is now its own
+> hub at <https://samirsahoo.github.io/system-design/>, with its own repository
+> (`system-design-hub`) and its own CONTENT-STATUS. Rows below written as
+> `system-design-hub:/<path>` were published here historically and now live there;
+> the retired URLs under `/system-design/` redirect.
 
 ## Published (batch 1)
 
@@ -30,10 +37,10 @@ Last updated: 2026-11-01
 | 12 | Domain-Driven Design Fundamentals | `/domain-driven-design/fundamentals` | Spring example ✔ |
 | 13 | What Is a Bounded Context? | `/domain-driven-design/strategic/bounded-context` | inline |
 | 14 | Microservices versus Modular Monolith | `/microservices/fundamentals/microservices-vs-modular-monolith` | — |
-| 15 | Introduction to System Design | `/system-design/introduction` | — |
-| 16 | Designing an Order Management System | `/system-design/case-studies/order-management-system` | — |
+| 15 | Introduction to System Design | `system-design-hub:/introduction` | — |
+| 16 | Designing an Order Management System | `system-design-hub:/case-studies/order-management-system` | — |
 
-Supporting pages: Diagram Building Blocks (`/system-design/diagram-patterns`), Adapter vs
+Supporting pages: Diagram Building Blocks (`system-design-hub:/diagram-patterns`), Adapter vs
 Decorator vs Proxy vs Facade, Factory Patterns Compared, Glossary, About, six learning
 paths.
 
@@ -131,23 +138,23 @@ Pattern articles include runnable examples under `examples/java/src/hub/patterns
 | 91 | Consistency and Consensus | `/data-systems/consistency-and-consensus` |
 | 92 | Batch Processing | `/data-systems/batch-processing` |
 | 93 | Stream Processing | `/data-systems/stream-processing` |
-| 94 | Scaling from Zero to Millions of Users | `/system-design/building-blocks/scaling-from-zero-to-millions` |
-| 95 | Load Balancing and Proxies | `/system-design/building-blocks/load-balancing` |
-| 96 | Caching Strategies | `/system-design/building-blocks/caching-strategies` |
-| 97 | Consistent Hashing | `/system-design/building-blocks/consistent-hashing` |
-| 98 | CAP Theorem and PACELC | `/system-design/building-blocks/cap-theorem-and-pacelc` |
-| 99 | Choosing a Database | `/system-design/building-blocks/choosing-a-database` |
-| 100 | Unique ID Generation | `/system-design/building-blocks/unique-id-generation` |
-| 101 | Message Queues and Delivery Semantics | `/system-design/building-blocks/message-queues-and-delivery-semantics` |
-| 102 | Long Polling, WebSockets and SSE | `/system-design/building-blocks/real-time-communication` |
-| 103 | Deployment Strategies | `/system-design/building-blocks/deployment-strategies` |
-| 104 | HTTPS, Password Storage and API Request Signing | `/system-design/building-blocks/security-fundamentals` |
-| 105 | Designing a URL Shortener | `/system-design/case-studies/url-shortener` |
-| 106 | Designing a Rate Limiter | `/system-design/case-studies/rate-limiter` |
-| 107 | Designing a Payment System | `/system-design/case-studies/payment-system` |
-| 108 | Designing a Proximity Service | `/system-design/case-studies/proximity-service` |
+| 94 | Scaling from Zero to Millions of Users | `system-design-hub:/building-blocks/scaling-from-zero-to-millions` |
+| 95 | Load Balancing and Proxies | `system-design-hub:/building-blocks/load-balancing` |
+| 96 | Caching Strategies | `system-design-hub:/building-blocks/caching-strategies` |
+| 97 | Consistent Hashing | `system-design-hub:/building-blocks/consistent-hashing` |
+| 98 | CAP Theorem and PACELC | `system-design-hub:/building-blocks/cap-theorem-and-pacelc` |
+| 99 | Choosing a Database | `system-design-hub:/building-blocks/choosing-a-database` |
+| 100 | Unique ID Generation | `system-design-hub:/building-blocks/unique-id-generation` |
+| 101 | Message Queues and Delivery Semantics | `system-design-hub:/building-blocks/message-queues-and-delivery-semantics` |
+| 102 | Long Polling, WebSockets and SSE | `system-design-hub:/building-blocks/real-time-communication` |
+| 103 | Deployment Strategies | `system-design-hub:/building-blocks/deployment-strategies` |
+| 104 | HTTPS, Password Storage and API Request Signing | `system-design-hub:/building-blocks/security-fundamentals` |
+| 105 | Designing a URL Shortener | `system-design-hub:/case-studies/url-shortener` |
+| 106 | Designing a Rate Limiter | `system-design-hub:/case-studies/rate-limiter` |
+| 107 | Designing a Payment System | `system-design-hub:/case-studies/payment-system` |
+| 108 | Designing a Proximity Service | `system-design-hub:/case-studies/proximity-service` |
 
-New sections: `/data-systems` (Data-Intensive Systems) and `/system-design/building-blocks`.
+New sections: `/data-systems` (Data-Intensive Systems) and `system-design-hub:/building-blocks`.
 
 ## Published (batch 4, 2026-11-01): system design case studies, distributed data patterns and Archify diagrams
 
@@ -155,25 +162,25 @@ Researched with web sources (Discord, Uber H3, Netflix Open Connect, LMAX, Kafka
 
 | # | Article | Path | Archify diagram |
 |---|---|---|---|
-| 109 | Designing a Chat System | `/system-design/case-studies/chat-system` | `chat-system` |
-| 110 | Designing a News Feed | `/system-design/case-studies/news-feed` | `news-feed` |
-| 111 | Designing a Notification Service | `/system-design/case-studies/notification-service` | `notification-service` |
-| 112 | Designing a Video Streaming Platform | `/system-design/case-studies/video-streaming` | `video-pipeline` |
-| 113 | Designing a Web Crawler | `/system-design/case-studies/web-crawler` | `web-crawler` |
-| 114 | Designing Search Autocomplete | `/system-design/case-studies/search-autocomplete` | `autocomplete` |
-| 115 | Designing a Distributed Key-Value Store | `/system-design/case-studies/distributed-key-value-store` | `distributed-kv-store` |
-| 116 | Designing Collaborative Editing | `/system-design/case-studies/collaborative-editing` | `collaborative-editing` |
-| 117 | Designing a Stock Exchange | `/system-design/case-studies/stock-exchange` | `stock-exchange` |
-| 118 | Designing a Ride-Sharing Service | `/system-design/case-studies/ride-sharing` | `ride-sharing` |
-| 119 | Designing a Metrics Monitoring and Alerting System | `/system-design/case-studies/metrics-monitoring` | `metrics-monitoring` |
-| 120 | Designing a Flash Sale System | `/system-design/case-studies/flash-sale` | `flash-sale` |
-| 121 | Designing File Storage and Sync | `/system-design/case-studies/file-storage-sync` | `file-sync` |
+| 109 | Designing a Chat System | `system-design-hub:/case-studies/chat-system` | `chat-system` |
+| 110 | Designing a News Feed | `system-design-hub:/case-studies/news-feed` | `news-feed` |
+| 111 | Designing a Notification Service | `system-design-hub:/case-studies/notification-service` | `notification-service` |
+| 112 | Designing a Video Streaming Platform | `system-design-hub:/case-studies/video-streaming` | `video-pipeline` |
+| 113 | Designing a Web Crawler | `system-design-hub:/case-studies/web-crawler` | `web-crawler` |
+| 114 | Designing Search Autocomplete | `system-design-hub:/case-studies/search-autocomplete` | `autocomplete` |
+| 115 | Designing a Distributed Key-Value Store | `system-design-hub:/case-studies/distributed-key-value-store` | `distributed-kv-store` |
+| 116 | Designing Collaborative Editing | `system-design-hub:/case-studies/collaborative-editing` | `collaborative-editing` |
+| 117 | Designing a Stock Exchange | `system-design-hub:/case-studies/stock-exchange` | `stock-exchange` |
+| 118 | Designing a Ride-Sharing Service | `system-design-hub:/case-studies/ride-sharing` | `ride-sharing` |
+| 119 | Designing a Metrics Monitoring and Alerting System | `system-design-hub:/case-studies/metrics-monitoring` | `metrics-monitoring` |
+| 120 | Designing a Flash Sale System | `system-design-hub:/case-studies/flash-sale` | `flash-sale` |
+| 121 | Designing File Storage and Sync | `system-design-hub:/case-studies/file-storage-sync` | `file-sync` |
 | 122 | Saga Pattern: Choreography versus Orchestration | `/microservices/data-consistency/saga-pattern` | `saga-orchestration` |
 | 123 | Transactional Outbox and Idempotent Inbox | `/microservices/data-consistency/transactional-outbox` | `transactional-outbox` |
 | 124 | CQRS and Event Sourcing | `/microservices/data-consistency/cqrs-and-event-sourcing` | `cqrs-event-sourcing` |
 | 125 | Idempotency: Safe Retries | `/microservices/reliability/idempotency` | `idempotency-key` |
-| 126 | DNS and What Happens When You Type a URL | `/system-design/building-blocks/dns-and-web-request-lifecycle` | `dns-resolution` |
-| 127 | Probabilistic Data Structures | `/system-design/building-blocks/probabilistic-data-structures` | — |
+| 126 | DNS and What Happens When You Type a URL | `system-design-hub:/building-blocks/dns-and-web-request-lifecycle` | `dns-resolution` |
+| 127 | Probabilistic Data Structures | `system-design-hub:/building-blocks/probabilistic-data-structures` | — |
 | 128 | REST vs GraphQL vs gRPC vs Messaging | `/comparisons/rest-graphql-grpc` | — |
 
 ## Suggested next batches
@@ -205,5 +212,4 @@ The authoritative lists are the `planned:` entries in each section's `_index.md`
 | Hexagonal architecture | `content/hexagonal-architecture/_index.md` |
 | DDD (strategic, tactical, advanced) | `content/domain-driven-design/*/_index.md` |
 | Microservices (all subsections) | `content/microservices/*/_index.md` |
-| System design case studies | `content/system-design/case-studies/_index.md` |
 | Comparisons | `content/comparisons/_index.md` |

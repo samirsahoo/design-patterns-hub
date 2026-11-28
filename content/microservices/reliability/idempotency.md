@@ -13,8 +13,6 @@ prerequisites:
   - /microservices/reliability/circuit-breakers-and-resilience4j
 related:
   - /microservices/data-consistency/transactional-outbox
-  - /system-design/case-studies/payment-system
-  - /system-design/building-blocks/message-queues-and-delivery-semantics
 ---
 
 ## Simple definition
@@ -137,7 +135,7 @@ See [Transactional Outbox and Inbox](/microservices/data-consistency/transaction
 
 ## Retries and idempotency together
 
-[Retry policies](/microservices/reliability/circuit-breakers-and-resilience4j) should apply only to idempotent operations, with backoff and jitter. Exactly-once processing = **at-least-once delivery (retries) + idempotency**; see [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics).
+[Retry policies](/microservices/reliability/circuit-breakers-and-resilience4j) should apply only to idempotent operations, with backoff and jitter. Exactly-once processing = **at-least-once delivery (retries) + idempotency**; see [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/).
 
 ## Common mistakes
 
@@ -177,7 +175,7 @@ Natural idempotence, unique constraints, conditional writes, or an inbox of proc
 
 - [Circuit Breakers and Resilience4j](/microservices/reliability/circuit-breakers-and-resilience4j)
 - [Transactional Outbox and Inbox](/microservices/data-consistency/transactional-outbox)
-- [Designing a Payment System](/system-design/case-studies/payment-system)
+- [Designing a Payment System](https://samirsahoo.github.io/system-design/case-studies/payment-system/)
 
 ## References
 

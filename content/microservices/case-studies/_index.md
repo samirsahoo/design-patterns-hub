@@ -20,4 +20,4 @@ Each case study covers:
 
 Each one also asks explicitly whether a modular monolith would be the better choice.
 
-The first case study, [Designing an Order Management System](/system-design/case-studies/order-management-system), lives in the System Design section because it follows the full system-design framework.
+The first case study, [Designing an Order Management System](https://samirsahoo.github.io/system-design/case-studies/order-management-system/), lives in the System Design section because it follows the full system-design framework.

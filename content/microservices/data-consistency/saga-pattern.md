@@ -15,7 +15,6 @@ prerequisites:
 related:
   - /microservices/data-consistency/transactional-outbox
   - /comparisons/observer-mediator-event-bus
-  - /system-design/case-studies/order-management-system
 ---
 
 ## Simple definition
@@ -179,7 +178,7 @@ Messages are delivered at least once; duplicates must not repeat effects or adva
 
 - [Transactional Outbox and Inbox](/microservices/data-consistency/transactional-outbox)
 - [CQRS and Event Sourcing](/microservices/data-consistency/cqrs-and-event-sourcing)
-- [Designing an Order Management System](/system-design/case-studies/order-management-system)
+- [Designing an Order Management System](https://samirsahoo.github.io/system-design/case-studies/order-management-system/)
 - [Observer vs Mediator vs Event Bus](/comparisons/observer-mediator-event-bus)
 
 ## References

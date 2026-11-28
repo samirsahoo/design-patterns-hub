@@ -117,7 +117,7 @@ Schema migrations should be **expand and contract**: add the new column (nullabl
 
 - Servers are usually upgraded before clients, so servers need backward compatibility on requests and forward compatibility on responses.
 - REST/JSON APIs evolve by adding optional fields and never removing or changing the meaning of existing ones; breaking changes need a new **version** (URL, header or media type). See [RESTful API Design](/spring/web/rest-api-design-and-error-handling).
-- RPC frameworks make a remote call look like a local function call, but a network call is fundamentally different: it can time out with an unknown outcome, retries may duplicate it (so it needs [idempotency](/system-design/case-studies/payment-system)), latency varies, and parameters must be encoded. Do not hide those differences.
+- RPC frameworks make a remote call look like a local function call, but a network call is fundamentally different: it can time out with an unknown outcome, retries may duplicate it (so it needs [idempotency](https://samirsahoo.github.io/system-design/case-studies/payment-system/)), latency varies, and parameters must be encoded. Do not hide those differences.
 
 ### Through asynchronous messages
 

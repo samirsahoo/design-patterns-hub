@@ -12,7 +12,6 @@ prerequisites:
   - /data-systems/distributed-systems-faults
   - /data-systems/transactions-and-isolation
 related:
-  - /system-design/building-blocks/cap-theorem-and-pacelc
   - /data-systems/replication
   - /microservices/fundamentals/service-discovery
 ---
@@ -69,7 +68,7 @@ sequenceDiagram
 
 ### The cost: CAP
 
-If the network between two data centres is interrupted, a linearizable system must make the replicas that cannot reach the leader **unavailable** (they cannot know whether newer writes happened). A system that keeps all replicas available during a partition cannot be linearizable. That is the precise meaning of the CAP theorem: when a **P**artition occurs, choose **C**onsistency (linearizability) or **A**vailability. Linearizability is also slow even without partitions: response time is proportional to network delay uncertainty. See [CAP Theorem and PACELC](/system-design/building-blocks/cap-theorem-and-pacelc).
+If the network between two data centres is interrupted, a linearizable system must make the replicas that cannot reach the leader **unavailable** (they cannot know whether newer writes happened). A system that keeps all replicas available during a partition cannot be linearizable. That is the precise meaning of the CAP theorem: when a **P**artition occurs, choose **C**onsistency (linearizability) or **A**vailability. Linearizability is also slow even without partitions: response time is proportional to network delay uncertainty. See [CAP Theorem and PACELC](https://samirsahoo.github.io/system-design/building-blocks/cap-theorem-and-pacelc/).
 
 ## Ordering guarantees
 
@@ -128,7 +127,7 @@ Two promises make it work: a participant that votes "yes" gives up the right to 
 - the coordinator is a single point of failure, often an application server that is not itself replicated
 - XA transactions (the cross-technology 2PC standard used by Java's JTA) cannot detect deadlocks across systems and amplify failures.
 
-This is why microservices avoid distributed transactions and use **sagas** with compensating actions and the **transactional outbox** instead. See the [order management case study](/system-design/case-studies/order-management-system).
+This is why microservices avoid distributed transactions and use **sagas** with compensating actions and the **transactional outbox** instead. See the [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/).
 
 ## Consensus algorithms
 
@@ -204,7 +203,7 @@ Two, because a majority (3) is still available.
 
 ## Related topics
 
-- [CAP Theorem and PACELC](/system-design/building-blocks/cap-theorem-and-pacelc)
+- [CAP Theorem and PACELC](https://samirsahoo.github.io/system-design/building-blocks/cap-theorem-and-pacelc/)
 - [Replication](/data-systems/replication)
 - [The Trouble with Distributed Systems](/data-systems/distributed-systems-faults)
 - [Service Discovery](/microservices/fundamentals/service-discovery)

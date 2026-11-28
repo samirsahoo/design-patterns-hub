@@ -143,7 +143,7 @@ A retailer wants online ordering. The stated requirements are a catalogue, a car
 4. **Evaluate against the drivers.** Idempotent payment handling and the ten-times peak can be met by a horizontally scaled monolith with a queue in front of payment confirmation. Microservices would add a platform the team cannot operate yet.
 5. **Decide and record.** A modular monolith with Hexagonal modules, recorded in an ADR together with the conditions for revisiting the decision, such as "a second team takes ownership of payments".
 
-The [order management case study](/system-design/case-studies/order-management-system) develops this example in full.
+The [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/) develops this example in full.
 
 ## Advantages and disadvantages of explicit architecture work
 
@@ -199,7 +199,7 @@ None in general. The right style depends on quality-attribute priorities, team s
 - [Layered versus Hexagonal Architecture](/hexagonal-architecture/layered-vs-hexagonal)
 - [Microservices versus Modular Monolith](/microservices/fundamentals/microservices-vs-modular-monolith)
 - [Domain-Driven Design Fundamentals](/domain-driven-design/fundamentals)
-- [Introduction to System Design](/system-design/introduction)
+- [Introduction to System Design](https://samirsahoo.github.io/system-design/introduction/)
 
 ## References
 

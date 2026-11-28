@@ -14,7 +14,6 @@ prerequisites:
   - /spring/data/transactions
 related:
   - /microservices/operations/observability-micrometer-opentelemetry
-  - /system-design/case-studies/order-management-system
 ---
 
 ## Simple definition
@@ -124,7 +123,7 @@ Consumer<Message<OrderPlaced>> reservePayment(PaymentService payments, Processed
 }
 ```
 
-See the [order management case study](/system-design/case-studies/order-management-system) for a saga with an outbox end to end.
+See the [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/) for a saga with an outbox end to end.
 
 ## Event design
 

@@ -20,7 +20,7 @@ Corrections, clearer explanations, better examples and new articles are all welc
    ```bash
    hugo new --kind pattern design-patterns/creational/singleton.md
    hugo new --kind architecture software-architecture/clean-architecture.md
-   hugo new --kind case-study system-design/case-studies/url-shortener.md
+   hugo new --kind case-study microservices/case-studies/order-flow.md
    hugo new spring/data/transaction-propagation.md
    ```
 
@@ -53,7 +53,7 @@ Before you open a pull request, confirm that the article:
 - [ ] uses Java 21 and labels anything version-specific with a `[!VERSION]` callout;
 - [ ] distinguishes precisely between similar ideas (for example, GoF Factory Method
       versus a simple factory; "Spring implements X" versus "Spring resembles X");
-- [ ] labels assumptions and shows calculations (system design);
+- [ ] labels assumptions and shows calculations, for anything with capacity numbers;
 - [ ] uses original wording and examples, and cites sources for facts and quotations;
 - [ ] contains no credentials, tokens, internal URLs or personal information.
 

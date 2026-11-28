@@ -13,7 +13,6 @@ prerequisites:
 related:
   - /microservices/fundamentals/microservices-vs-modular-monolith
   - /design-patterns/structural/adapter
-  - /system-design/case-studies/order-management-system
 ---
 
 ## Simple definition
@@ -224,7 +223,7 @@ Listen for changes in language, look at which experts own which rules, and consi
 - [Domain-Driven Design Fundamentals](/domain-driven-design/fundamentals)
 - [Microservices versus Modular Monolith](/microservices/fundamentals/microservices-vs-modular-monolith)
 - [Adapter Pattern](/design-patterns/structural/adapter) — the building block of an ACL
-- [Designing an Order Management System](/system-design/case-studies/order-management-system)
+- [Designing an Order Management System](https://samirsahoo.github.io/system-design/case-studies/order-management-system/)
 
 ## References
 

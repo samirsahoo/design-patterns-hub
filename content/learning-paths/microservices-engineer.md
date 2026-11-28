@@ -26,17 +26,16 @@ steps:
     why: "How to keep one slow dependency from taking down everything."
   - title: "Distributed data: sagas, outbox and idempotency"
     page: /microservices/data-consistency/saga-pattern
-    also: [/microservices/data-consistency/transactional-outbox, /microservices/reliability/idempotency, /microservices/data-consistency/cqrs-and-event-sourcing, /system-design/case-studies/order-management-system]
-    why: "The case study shows an orchestrated saga with a transactional outbox and idempotent payments end to end."
+    also: [/microservices/data-consistency/transactional-outbox, /microservices/reliability/idempotency, /microservices/data-consistency/cqrs-and-event-sourcing]
+    why: "An orchestrated saga with a transactional outbox and idempotent payments, end to end."
   - title: "Observability: logs, metrics, traces and OpenTelemetry"
     page: /microservices/operations/observability-micrometer-opentelemetry
     why: "You cannot operate what you cannot see."
-  - title: "Deployment: containers, orchestration and release strategies"
-    page: /system-design/building-blocks/deployment-strategies
-    why: "Rolling, blue–green and canary releases, and what an orchestrator does for you."
   - title: "Security between services"
     page: /spring/security/oauth2-oidc-and-jwt
     why: "Service identity, mutual TLS, token propagation and secrets management."
 ---
 
 Microservices are a trade-off, not a destination. This path starts with the decision to use them and returns to it in every case study.
+
+For release strategies, capacity estimation and worked system designs, continue in the [System Design Interview Knowledge Hub](https://samirsahoo.github.io/system-design/).

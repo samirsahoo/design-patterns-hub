@@ -37,7 +37,7 @@ Definitions are deliberately short. Follow the links for the full explanation, e
 ### C
 
 **Cache-aside**
-: A caching strategy in which the application reads from the cache, and on a miss loads from the database and populates the cache. See [Diagram Building Blocks](/system-design/diagram-patterns#cache-cache-aside).
+: A caching strategy in which the application reads from the cache, and on a miss loads from the database and populates the cache. See [Diagram Building Blocks](https://samirsahoo.github.io/system-design/diagram-patterns/#cache-cache-aside).
 
 **Circuit breaker**
 : A reliability pattern that stops calling a failing dependency for a period, failing fast instead of waiting for timeouts.
@@ -103,7 +103,7 @@ Definitions are deliberately short. Follow the links for the full explanation, e
 ### I
 
 **Idempotency**
-: The property that performing an operation several times has the same effect as performing it once. Essential for safe retries. See [the order management case study](/system-design/case-studies/order-management-system#failure-handling).
+: The property that performing an operation several times has the same effect as performing it once. Essential for safe retries. See [the order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/#failure-handling).
 
 **Invariant**
 : A business rule that must always hold, such as "an order has at least one line". Aggregates enforce invariants.
@@ -142,7 +142,7 @@ Definitions are deliberately short. Follow the links for the full explanation, e
 ### S
 
 **Saga**
-: A sequence of local transactions across services, with compensating actions to undo earlier steps if a later step fails. See [the order management case study](/system-design/case-studies/order-management-system#data-flow).
+: A sequence of local transactions across services, with compensating actions to undo earlier steps if a later step fails. See [the order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/#data-flow).
 
 **Sharding**
 : Splitting data across several databases by a key, to scale writes and storage.
@@ -156,7 +156,7 @@ Definitions are deliberately short. Follow the links for the full explanation, e
 ### T
 
 **Transactional outbox**
-: Writing outgoing messages to an outbox table in the same transaction as the state change, then publishing them separately, so that state and messages never diverge. See [the order management case study](/system-design/case-studies/order-management-system#the-transactional-outbox).
+: Writing outgoing messages to an outbox table in the same transaction as the state change, then publishing them separately, so that state and messages never diverge. See [the order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/#the-transactional-outbox).
 
 ### U
 

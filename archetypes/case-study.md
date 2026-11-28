@@ -8,10 +8,6 @@ draft: true
 tags: [system-design, case-study]
 keywords: []
 lastReviewed: {{ now.Format "2006-01-02" }}
-prerequisites:
-  - /system-design/introduction
-related:
-  - /system-design/diagram-patterns
 ---
 
 <!-- Create with: hugo new --kind case-study system-design/case-studies/<slug>.md

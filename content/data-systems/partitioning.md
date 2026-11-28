@@ -11,9 +11,7 @@ lastReviewed: 2026-11-01
 prerequisites:
   - /data-systems/replication
 related:
-  - /system-design/building-blocks/consistent-hashing
   - /data-systems/transactions-and-isolation
-  - /system-design/diagram-patterns
 ---
 
 ## Simple definition
@@ -52,7 +50,7 @@ Apply a good hash function to the key and assign each partition a range of **has
 - ✅ Even distribution, even for skewed keys.
 - ❌ Range queries on the key are lost: adjacent keys are scattered across all partitions.
 
-Do **not** use `hash(key) mod N` with *N* = number of nodes: when *N* changes, almost every key moves. See rebalancing below and [Consistent Hashing](/system-design/building-blocks/consistent-hashing).
+Do **not** use `hash(key) mod N` with *N* = number of nodes: when *N* changes, almost every key moves. See rebalancing below and [Consistent Hashing](https://samirsahoo.github.io/system-design/building-blocks/consistent-hashing/).
 
 **Compound keys** combine both: Cassandra hashes the first part of the primary key (partition key) and sorts by the rest (clustering columns), so `(user_id, timestamp)` lets you range-scan one user's events efficiently.
 
@@ -167,10 +165,10 @@ Through any node that forwards, a routing tier, or partition-aware clients, usin
 
 ## Related topics
 
-- [Consistent Hashing](/system-design/building-blocks/consistent-hashing)
+- [Consistent Hashing](https://samirsahoo.github.io/system-design/building-blocks/consistent-hashing/)
 - [Replication](/data-systems/replication)
 - [Transactions and Isolation Levels](/data-systems/transactions-and-isolation)
-- [Diagram Building Blocks: sharding](/system-design/diagram-patterns#sharding)
+- [Diagram Building Blocks: sharding](https://samirsahoo.github.io/system-design/diagram-patterns/#sharding)
 
 ## References
 

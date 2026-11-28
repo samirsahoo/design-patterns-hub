@@ -13,7 +13,6 @@ prerequisites:
 related:
   - /data-systems/partitioning
   - /data-systems/consistency-and-consensus
-  - /system-design/building-blocks/cap-theorem-and-pacelc
 ---
 
 ## Simple definition
@@ -197,7 +196,7 @@ It discards all but one of several concurrent writes, and relies on unreliable c
 
 - [Partitioning (Sharding)](/data-systems/partitioning)
 - [Consistency and Consensus](/data-systems/consistency-and-consensus)
-- [CAP Theorem and PACELC](/system-design/building-blocks/cap-theorem-and-pacelc)
+- [CAP Theorem and PACELC](https://samirsahoo.github.io/system-design/building-blocks/cap-theorem-and-pacelc/)
 - [The Trouble with Distributed Systems](/data-systems/distributed-systems-faults)
 
 ## References

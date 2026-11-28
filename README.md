@@ -4,7 +4,7 @@
 
 An open, static handbook on Java, the 23 GoF design patterns, SOLID, Spring,
 software architecture, Hexagonal Architecture, Domain-Driven Design, microservices
-and system design. It serves two purposes: a personal knowledge base for interview
+and data-intensive systems. It serves two purposes: a personal knowledge base for interview
 preparation, and a public reference that developers can find through search engines.
 
 Every article explains the problem, the idea, a diagram, a practical example,
@@ -41,7 +41,6 @@ content/
                                  data-consistency/, operations/, case-studies/
   data-systems/                  data-intensive systems: storage, replication, partitioning,
                                  transactions, consensus, batch and stream processing
-  system-design/                 introduction, diagram building blocks, building-blocks/, case-studies/
   comparisons/                   pattern and architecture comparisons
   glossary.md, about.md, search.md
 layouts/                         site templates (no third-party theme)
@@ -100,7 +99,7 @@ hugo server            # http://localhost:1313/
 | `hugo --gc --minify --baseURL https://<owner>.github.io/<repo>/` | Build exactly as GitHub Pages will serve a project site |
 | `hugo new --kind pattern design-patterns/creational/singleton.md` | New pattern article |
 | `hugo new --kind architecture software-architecture/clean-architecture.md` | New architecture article |
-| `hugo new --kind case-study system-design/case-studies/url-shortener.md` | New case study |
+| `hugo new --kind case-study microservices/case-studies/order-flow.md` | New case study |
 | `hugo new java/fundamentals/generics.md` | Any other article (default archetype) |
 
 To show repository links ("Edit on GitHub", "View source") locally, set
@@ -150,7 +149,8 @@ To show repository links ("Edit on GitHub", "View source") locally, set
   example code.
 - Supported and used here: `flowchart`, `sequenceDiagram`, `classDiagram`,
   `stateDiagram-v2`, `erDiagram`. Check new syntax against Mermaid 11.17.
-- Reusable system-design shapes are documented in `/system-design/diagram-patterns`.
+- Reusable system-design shapes are documented in the [System Design hub](https://samirsahoo.github.io/system-design/diagram-patterns/),
+  which now hosts the system design curriculum that used to live under `content/system-design/`.
 - Optional interactive diagrams (Archify): commit the JSON under `diagrams/archify/`
   and the generated HTML under `static/diagrams/`, then link it:
 

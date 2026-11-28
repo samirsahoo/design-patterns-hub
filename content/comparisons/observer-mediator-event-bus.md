@@ -102,7 +102,7 @@ The same distinction reappears between microservices:
 - **Choreography** (event bus style): each service publishes domain events to a broker and reacts to others' events. No central coordinator. Simple to start, but the overall business process is implicit and hard to change.
 - **Orchestration** (mediator style): a saga orchestrator sends commands to services and decides the next step from their replies. The process is explicit in one place, at the cost of a central component.
 
-See [Event-Driven Microservices](/microservices/communication/event-driven-spring-cloud-stream) and the saga in the [order management case study](/system-design/case-studies/order-management-system).
+See [Event-Driven Microservices](/microservices/communication/event-driven-spring-cloud-stream) and the saga in the [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/).
 
 ## How to choose
 

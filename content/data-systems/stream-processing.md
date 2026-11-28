@@ -11,7 +11,6 @@ lastReviewed: 2026-11-01
 prerequisites:
   - /data-systems/batch-processing
 related:
-  - /system-design/building-blocks/message-queues-and-delivery-semantics
   - /microservices/communication/event-driven-spring-cloud-stream
   - /data-systems/encoding-and-schema-evolution
 ---
@@ -55,7 +54,7 @@ flowchart LR
     T1 --> G2
 ```
 
-Because log reads do not delete anything, adding a new consumer never affects existing ones, and the log's disk usage is bounded by a retention time rather than by consumer speed. A slow consumer just falls behind (monitor **consumer lag**). Kafka's speed comes from sequential disk I/O, batching and **zero-copy** transfer (`sendfile`) from the page cache to the network socket. See [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics).
+Because log reads do not delete anything, adding a new consumer never affects existing ones, and the log's disk usage is bounded by a retention time rather than by consumer speed. A slow consumer just falls behind (monitor **consumer lag**). Kafka's speed comes from sequential disk I/O, batching and **zero-copy** transfer (`sendfile`) from the page cache to the network socket. See [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/).
 
 ## Databases and streams
 
@@ -192,7 +191,7 @@ Effectively once: the visible result is as if each event were processed once, ac
 
 ## Related topics
 
-- [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics)
+- [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/)
 - [Event-Driven Microservices with Spring Cloud Stream](/microservices/communication/event-driven-spring-cloud-stream)
 - [Encoding and Schema Evolution](/data-systems/encoding-and-schema-evolution)
 - [Batch Processing](/data-systems/batch-processing)

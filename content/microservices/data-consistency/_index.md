@@ -9,6 +9,6 @@ planned:
   - "Distributed locking trade-offs"
 ---
 
-The [order management case study](/system-design/case-studies/order-management-system#data-flow) shows a saga with a transactional outbox end to end.
+The [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/#data-flow) shows a saga with a transactional outbox end to end.
 
 Published: [Saga Pattern](/microservices/data-consistency/saga-pattern), [Transactional Outbox and Inbox](/microservices/data-consistency/transactional-outbox) and [CQRS and Event Sourcing](/microservices/data-consistency/cqrs-and-event-sourcing).

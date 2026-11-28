@@ -13,7 +13,6 @@ prerequisites:
   - /spring/web/rest-api-design-and-error-handling
 related:
   - /data-systems/encoding-and-schema-evolution
-  - /system-design/building-blocks/message-queues-and-delivery-semantics
   - /microservices/fundamentals/api-gateway
 ---
 
@@ -100,7 +99,7 @@ Not a request/response API at all: producers publish events or commands to a bro
 - ✅ Temporal decoupling (the consumer can be down), load levelling, fan-out to many consumers, replay (Kafka).
 - ❌ Eventual consistency; harder to trace; no immediate answer to the caller; duplicates must be handled ([idempotency](/microservices/reliability/idempotency)).
 
-See [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics).
+See [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/).
 
 ## How to choose
 
@@ -139,7 +138,7 @@ When the caller does not need an immediate result, when work should survive the 
 
 - [RESTful API Design and Global Exception Handling](/spring/web/rest-api-design-and-error-handling)
 - [Encoding and Schema Evolution](/data-systems/encoding-and-schema-evolution)
-- [Message Queues and Delivery Semantics](/system-design/building-blocks/message-queues-and-delivery-semantics)
+- [Message Queues and Delivery Semantics](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/)
 - [API Gateway with Spring Cloud Gateway](/microservices/fundamentals/api-gateway)
 
 ## References

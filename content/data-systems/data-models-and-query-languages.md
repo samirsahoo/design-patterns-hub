@@ -11,7 +11,6 @@ lastReviewed: 2026-11-01
 prerequisites:
   - /data-systems/reliability-scalability-maintainability
 related:
-  - /system-design/building-blocks/choosing-a-database
   - /spring/data/entity-mappings-and-fetch-strategies
   - /data-systems/storage-engines
 ---
@@ -104,7 +103,7 @@ The `*0..` means "follow `WITHIN` edges any number of times" — a **variable-le
 | Is about connections: social networks, fraud rings, recommendations, network topology | Graph |
 | Needs flexible attributes per record | Document, or relational with a JSON column |
 
-For a deeper decision guide including key-value, wide-column, time-series and search, see [Choosing a Database](/system-design/building-blocks/choosing-a-database).
+For a deeper decision guide including key-value, wide-column, time-series and search, see [Choosing a Database](https://samirsahoo.github.io/system-design/building-blocks/choosing-a-database/).
 
 ## Common mistakes
 
@@ -141,7 +140,7 @@ When the data is dominated by many-to-many relationships and queries traverse pa
 
 ## Related topics
 
-- [Choosing a Database](/system-design/building-blocks/choosing-a-database)
+- [Choosing a Database](https://samirsahoo.github.io/system-design/building-blocks/choosing-a-database/)
 - [Storage Engines](/data-systems/storage-engines)
 - [Entity Mappings and Fetch Strategies](/spring/data/entity-mappings-and-fetch-strategies)
 

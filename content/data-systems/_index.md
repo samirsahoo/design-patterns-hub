@@ -26,4 +26,4 @@ Most backend systems are limited by data, not by CPU: how much of it there is, h
 10. [Batch Processing](/data-systems/batch-processing) — MapReduce, dataflow engines and joins at scale.
 11. [Stream Processing](/data-systems/stream-processing) — logs, change data capture, event sourcing and windows.
 
-The [system design building blocks](/system-design/building-blocks) apply these ideas to caches, load balancers, queues and ID generators, and the [case studies](/system-design/case-studies) apply them end to end.
+The [system design building blocks](https://samirsahoo.github.io/system-design/building-blocks/) apply these ideas to caches, load balancers, queues and ID generators, and the [case studies](https://samirsahoo.github.io/system-design/case-studies/) apply them end to end.

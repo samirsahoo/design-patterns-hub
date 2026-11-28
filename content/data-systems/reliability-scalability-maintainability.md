@@ -8,10 +8,7 @@ status: complete
 tags: [data-systems, reliability, scalability, performance, system-design]
 keywords: [reliability scalability maintainability, fault vs failure, tail latency p99, percentiles response time, load parameters fan-out, scale up vs scale out, operability simplicity evolvability, ddia chapter 1]
 lastReviewed: 2026-11-01
-prerequisites:
-  - /system-design/introduction
 related:
-  - /system-design/building-blocks/scaling-from-zero-to-millions
   - /microservices/operations/observability-micrometer-opentelemetry
   - /microservices/reliability/circuit-breakers-and-resilience4j
 ---
@@ -92,7 +89,7 @@ Response-time objectives are written as **SLOs** ("p99 < 300 ms over 30 days") a
 - **Elastic** systems add resources automatically; manual scaling is simpler and more predictable.
 - There is no generic scalable architecture. A system handling 100,000 requests/s of 1 kB each looks nothing like one handling 3 requests/minute of 2 GB each. Design around the load parameters that matter, and do not build for scale you do not have.
 
-See [Scaling from Zero to Millions of Users](/system-design/building-blocks/scaling-from-zero-to-millions) for the usual progression.
+See [Scaling from Zero to Millions of Users](https://samirsahoo.github.io/system-design/building-blocks/scaling-from-zero-to-millions/) for the usual progression.
 
 ## Maintainability
 
@@ -140,10 +137,10 @@ Operability, simplicity and evolvability.
 
 ## Related topics
 
-- [Scaling from Zero to Millions of Users](/system-design/building-blocks/scaling-from-zero-to-millions)
+- [Scaling from Zero to Millions of Users](https://samirsahoo.github.io/system-design/building-blocks/scaling-from-zero-to-millions/)
 - [Observability with Micrometer and OpenTelemetry](/microservices/operations/observability-micrometer-opentelemetry)
 - [Circuit Breakers and Resilience4j](/microservices/reliability/circuit-breakers-and-resilience4j)
-- [Introduction to System Design](/system-design/introduction)
+- [Introduction to System Design](https://samirsahoo.github.io/system-design/introduction/)
 
 ## References
 

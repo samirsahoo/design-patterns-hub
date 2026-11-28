@@ -15,7 +15,6 @@ prerequisites:
 related:
   - /domain-driven-design/fundamentals
   - /design-patterns/structural/adapter
-  - /system-design/case-studies/order-management-system
 ---
 
 ## What you will build
@@ -136,7 +135,7 @@ The command is a record with plain types. It belongs to the application, not to 
 The order is saved **before** the payment call and again afterwards. If the process crashes during the payment call, a `PENDING_PAYMENT` order remains as evidence, and a reconciliation job can query the provider with the order ID. This is deliberate: the use case is **not** wrapped in one database transaction, because holding a transaction open across a remote call ties up a database connection for as long as the provider takes to respond.
 
 > [!TRADEOFF] Transactions around remote calls
-> Putting `@Transactional` on a method that calls an external service holds a database connection during the network call, and a rollback cannot undo the charge anyway. Record intent, call out, record the outcome, and handle the gap with idempotency and reconciliation. The [order management case study](/system-design/case-studies/order-management-system#failure-handling) develops this further.
+> Putting `@Transactional` on a method that calls an external service holds a database connection during the network call, and a rollback cannot undo the charge anyway. Record intent, call out, record the outcome, and handle the gap with idempotency and reconciliation. The [order management case study](https://samirsahoo.github.io/system-design/case-studies/order-management-system/#failure-handling) develops this further.
 
 ## Inbound adapter: the REST controller
 
@@ -283,7 +282,7 @@ Usually at the application-service boundary — either with `@Transactional` on 
 - [Layered versus Hexagonal Architecture](/hexagonal-architecture/layered-vs-hexagonal)
 - [Domain-Driven Design Fundamentals](/domain-driven-design/fundamentals)
 - [Dependency Injection in Java](/spring/core/dependency-injection)
-- [Designing an Order Management System](/system-design/case-studies/order-management-system)
+- [Designing an Order Management System](https://samirsahoo.github.io/system-design/case-studies/order-management-system/)
 
 ## References
 

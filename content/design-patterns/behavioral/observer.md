@@ -100,7 +100,7 @@ Modern code mostly pushes **immutable event objects** (records), which can also 
 | One object graph | Observer (this article) | Synchronous, in memory |
 | One Spring application | [`ApplicationEventPublisher` and `@EventListener`](/spring/core/application-events), `@TransactionalEventListener` | Sync or async; can run after commit |
 | Streams of values with back-pressure | Reactive Streams (`java.util.concurrent.Flow`, Project Reactor) | Asynchronous, demand-driven |
-| Several services | A message broker (Kafka, RabbitMQ) | Durable, asynchronous, [at-least-once](/system-design/building-blocks/message-queues-and-delivery-semantics) |
+| Several services | A message broker (Kafka, RabbitMQ) | Durable, asynchronous, [at-least-once](https://samirsahoo.github.io/system-design/building-blocks/message-queues-and-delivery-semantics/) |
 
 > [!WARNING] In-memory observers are lost on crash
 > If the process dies after the order is saved but before observers run, the email is never sent. When a side effect must happen, store the event in the same transaction (the transactional outbox) and deliver it through a broker. See [Event-Driven Microservices](/microservices/communication/event-driven-spring-cloud-stream).
