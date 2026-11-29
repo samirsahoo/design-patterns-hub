@@ -8,8 +8,12 @@ steps:
     page: /microservices/fundamentals/microservices-vs-modular-monolith
     why: "The decision that comes before every other one in this path."
   - title: "Service boundaries from bounded contexts"
-    page: /domain-driven-design/strategic/bounded-context
+    page: /microservices/fundamentals/service-boundaries
+    also: [/domain-driven-design/strategic/bounded-context]
     why: "Boundaries drawn along the domain avoid the distributed monolith."
+  - title: "Synchronous versus asynchronous communication"
+    page: /microservices/fundamentals/synchronous-versus-asynchronous-communication
+    why: "Availability multiplies along a call chain; events convert an outage into a backlog."
   - title: "Spring Cloud platform: discovery, gateway and configuration"
     page: /microservices/fundamentals/service-discovery
     also: [/microservices/fundamentals/api-gateway, /microservices/fundamentals/centralized-configuration]
@@ -19,7 +23,8 @@ steps:
     also: [/comparisons/rest-graphql-grpc]
     why: "Versioning, compatibility and consumer-driven contracts."
   - title: "Messaging: Kafka and RabbitMQ fundamentals"
-    page: /microservices/communication/event-driven-spring-cloud-stream
+    page: /microservices/communication/kafka-fundamentals
+    also: [/microservices/communication/event-driven-spring-cloud-stream]
     why: "Delivery guarantees, ordering, partitions and consumer groups."
   - title: "Resilience: timeouts, retries, circuit breakers, bulkheads"
     page: /microservices/reliability/circuit-breakers-and-resilience4j

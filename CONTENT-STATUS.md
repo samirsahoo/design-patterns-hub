@@ -10,7 +10,7 @@ When you publish an article:
 2. Remove it from the `planned:` list in its section's `_index.md`.
 3. Add `page:` to any learning-path step that covers it.
 
-Last updated: 2026-11-28
+Last updated: 2026-11-29
 
 > **The system design curriculum has moved.** Everything that used to live under
 > `content/system-design/`, plus the system design interview learning path, is now its own
@@ -183,16 +183,47 @@ Researched with web sources (Discord, Uber H3, Netflix Open Connect, LMAX, Kafka
 | 127 | Probabilistic Data Structures | `system-design-hub:/building-blocks/probabilistic-data-structures` | — |
 | 128 | REST vs GraphQL vs gRPC vs Messaging | `/comparisons/rest-graphql-grpc` | — |
 
+## Published (batch 5, 2026-11-29): Java, Spring, Spring Cloud and design-pattern fundamentals
+
+Inline code examples; every article ends with a Quick check. Fills the fundamental gaps left by
+batches 1–4: the platform layer under Java, the "Patterns in Spring" subsection (its first three
+articles), the two microservices topics every later article assumed, and the two design-pattern
+articles about *when not to* apply a pattern.
+
+| # | Article | Path |
+|---|---|---|
+| 129 | JVM, JRE and JDK: Compilation, Bytecode and Class Loading | `/java/fundamentals/jvm-jre-and-jdk` |
+| 130 | Types, Objects, Inheritance and Composition | `/java/fundamentals/types-objects-and-inheritance` |
+| 131 | Strings and Immutability | `/java/fundamentals/strings-and-immutability` |
+| 132 | Factory Method in Spring: @Bean Methods, FactoryBean and @Lookup | `/spring/patterns-in-spring/factory-method-bean-and-factorybean` |
+| 133 | Proxy in Spring: AOP, @Transactional and the Self-Invocation Trap | `/spring/patterns-in-spring/proxy-aop-and-self-invocation` |
+| 134 | Template Method in Spring: JdbcTemplate, Callbacks and the Real Hooks | `/spring/patterns-in-spring/template-method-jdbctemplate` |
+| 135 | Service Boundaries and Domain-Driven Decomposition | `/microservices/fundamentals/service-boundaries` |
+| 136 | Synchronous versus Asynchronous Communication | `/microservices/fundamentals/synchronous-versus-asynchronous-communication` |
+| 137 | Kafka Fundamentals for Spring Services | `/microservices/communication/kafka-fundamentals` |
+| 138 | Refactoring Toward Patterns: Worked Examples | `/design-patterns/refactoring-toward-patterns` |
+| 139 | Anti-Patterns and Pattern Overuse | `/design-patterns/anti-patterns-and-overuse` |
+| 140 | Command versus Strategy | `/comparisons/command-vs-strategy` |
+
+First articles in the `/spring/patterns-in-spring` section. `planned:` lists updated in
+`java/fundamentals`, `java/advanced` (class loading is now covered by article 129),
+`spring/patterns-in-spring`, `microservices/fundamentals`, `microservices/communication`,
+`design-patterns` (now empty) and `comparisons`. Learning-path steps gained `page:` entries in the
+Java fundamentals, design patterns, microservices engineer and Spring Boot developer paths.
+
 ## Suggested next batches
 
 Batches are chosen so that each one completes a learning-path stretch.
 
-- **Batch 4 — Java fundamentals path:** JVM/JRE/JDK, collections, generics,
-  exceptions, records and enums, concurrency basics, virtual threads.
-- **Batch 5 — Spring core and data:** ApplicationContext and bean lifecycle, AOP and
-  proxies, transactions and propagation, N+1, Spring Security basics.
-- **Batch 6 — Microservices reliability and data:** timeouts and retries, circuit
-  breaker, idempotency, saga, transactional outbox, CQRS.
+- **Batch 6 — the rest of Patterns in Spring:** dependency injection and the container,
+  Strategy (`PasswordEncoder`), Observer (application events), Adapter (`HandlerAdapter`),
+  Decorator (`BeanPostProcessor`), Chain of Responsibility (the filter chain).
+- **Batch 7 — remaining Java fundamentals:** enums, annotations, I/O and NIO.2, JVM
+  performance, profiling with JFR and heap dumps.
+- **Batch 8 — Spring gaps:** DTOs and mapping, Jackson serialization, repository design,
+  password storage, session authentication, logging, graceful shutdown.
+- **Batch 9 — microservices gaps:** database per service, API contracts and compatibility,
+  inter-service authentication, gRPC, RabbitMQ fundamentals, rate limiting, health checks.
 - **Next system design case studies:** inventory management, hotel reservation,
   ad click aggregation, distributed message queue, S3-like object store.
 

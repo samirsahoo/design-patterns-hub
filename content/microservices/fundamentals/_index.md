@@ -3,11 +3,8 @@ title: "Microservices Fundamentals"
 description: "Monoliths, modular monoliths, service boundaries and the basic infrastructure of a service landscape."
 weight: 10
 planned:
-  - "Service boundaries"
-  - "Domain-driven service decomposition"
   - "Database per service"
   - "API contracts and compatibility"
-  - "Synchronous versus asynchronous communication"
   - "Inter-service authentication"
 ---
 

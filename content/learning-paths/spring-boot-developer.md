@@ -9,7 +9,7 @@ steps:
     why: "The idea behind the whole framework, shown first in plain Java and then with Spring."
   - title: "The ApplicationContext, bean lifecycle and scopes"
     page: /spring/core/applicationcontext-and-beanfactory
-    also: [/spring/core/bean-lifecycle-and-scopes]
+    also: [/spring/core/bean-lifecycle-and-scopes, /spring/patterns-in-spring/factory-method-bean-and-factorybean]
     why: "What the container creates, when, and for how long."
   - title: "Configuration, profiles and properties"
     page: /spring/core/configuration-and-component-scanning
@@ -17,7 +17,7 @@ steps:
     why: "How one build runs in development, test and production."
   - title: "AOP and proxies"
     page: /spring/core/aop-and-proxies
-    also: [/spring/core/application-events, /spring/core/spring-expression-language]
+    also: [/spring/core/application-events, /spring/core/spring-expression-language, /spring/patterns-in-spring/proxy-aop-and-self-invocation]
     why: "How `@Transactional`, `@Cacheable` and security annotations actually work — and the self-invocation pitfall."
   - title: "Spring MVC and REST controllers"
     page: /spring/web/spring-mvc-architecture
@@ -28,7 +28,7 @@ steps:
     why: "Controllers, validation, Problem Details, JPA and tests in one runnable example."
   - title: "Spring Data JPA and Hibernate"
     page: /spring/data/spring-data-jpa-and-hibernate
-    also: [/spring/data/entity-mappings-and-fetch-strategies, /spring/data/jpql-and-criteria-api]
+    also: [/spring/data/entity-mappings-and-fetch-strategies, /spring/data/jpql-and-criteria-api, /spring/patterns-in-spring/template-method-jdbctemplate]
     why: "Entity lifecycle, relationships, lazy loading and the N+1 problem."
   - title: "Transactions, propagation and isolation"
     page: /spring/data/transactions

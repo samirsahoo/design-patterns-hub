@@ -3,15 +3,7 @@ title: "Java Fundamentals"
 description: "The core language and platform: JVM, types, OOP, exceptions, generics, collections."
 weight: 10
 planned:
-  - "JVM, JRE and JDK"
-  - "Compilation and bytecode"
-  - "Primitive and reference types"
-  - "Classes, objects and constructors"
-  - "Interfaces and abstract classes"
-  - "Inheritance and composition"
-  - "Encapsulation and polymorphism"
-  - "Strings and immutability"
-  - "Enums and records"
+  - "Enums"
   - "Annotations"
   - "I/O and NIO.2"
 ---

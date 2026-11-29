@@ -5,10 +5,15 @@ weight: 1
 audience: "Developers new to Java, or experienced developers filling gaps before interviews"
 steps:
   - title: "JVM, JRE and JDK; compilation and bytecode"
+    page: /java/fundamentals/jvm-jre-and-jdk
     why: "Everything else assumes you know what happens between `javac` and a running program."
-  - title: "Classes, objects, interfaces and records"
+  - title: "Types, objects, inheritance and composition"
+    page: /java/fundamentals/types-objects-and-inheritance
+    also: [/java/fundamentals/strings-and-immutability]
+    why: "Primitives versus references, initialization order, dynamic dispatch, and why composition usually beats inheritance."
+  - title: "Records, sealed classes and pattern matching"
     page: /java/fundamentals/modern-java-features
-    why: "The building blocks of object-oriented Java, including modern records and sealed types."
+    why: "The modern way to model data: transparent carriers, closed hierarchies and exhaustive switches."
   - title: "Object-oriented design with SOLID"
     page: /design-patterns/solid-principles
     why: "SOLID turns the OOP vocabulary into design rules you can apply and defend."

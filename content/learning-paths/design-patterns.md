@@ -47,12 +47,14 @@ steps:
   - title: "Pattern comparisons"
     page: /comparisons/adapter-decorator-proxy-facade
     why: "Many patterns share a structure; comparing them teaches intent."
-    also: [/comparisons/factory-patterns, /comparisons/strategy-state-template-method, /comparisons/observer-mediator-event-bus]
+    also: [/comparisons/factory-patterns, /comparisons/strategy-state-template-method, /comparisons/observer-mediator-event-bus, /comparisons/command-vs-strategy]
   - title: "Compound patterns and MVC"
     page: /design-patterns/compound-patterns-mvc
     why: "How patterns combine in real frameworks."
   - title: "Refactoring toward patterns"
-    why: "Worked examples of introducing a pattern when the code calls for it, not before."
+    page: /design-patterns/refactoring-toward-patterns
+    also: [/design-patterns/anti-patterns-and-overuse]
+    why: "Worked examples of introducing a pattern when the code calls for it, not before — and when not to."
 ---
 
 Read the first two steps in order. After that, you can read the pattern articles in any order — each lists its own prerequisites.
