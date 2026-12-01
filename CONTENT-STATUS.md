@@ -10,7 +10,7 @@ When you publish an article:
 2. Remove it from the `planned:` list in its section's `_index.md`.
 3. Add `page:` to any learning-path step that covers it.
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 > **The system design curriculum has moved.** Everything that used to live under
 > `content/system-design/`, plus the system design interview learning path, is now its own
@@ -224,8 +224,12 @@ Batches are chosen so that each one completes a learning-path stretch.
   password storage, session authentication, logging, graceful shutdown.
 - **Batch 9 — microservices gaps:** database per service, API contracts and compatibility,
   inter-service authentication, gRPC, RabbitMQ fundamentals, rate limiting, health checks.
-- **Next system design case studies:** inventory management, hotel reservation,
-  ad click aggregation, distributed message queue, S3-like object store.
+
+System design is no longer tracked here. Hotel reservation, ad click aggregation, the
+distributed message queue and the S3-like object store — the four that were listed as next
+when this hub still owned that curriculum — are published in `system-design-hub`, which
+keeps its own CONTENT-STATUS. Inventory management is the one that was never written; it
+belongs on that hub's planned list, not this one.
 
 ## Planned (by section)
 
